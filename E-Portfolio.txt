@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+    <head><title>E Portfolio</title>
+    <style type="text/css">
+      	* {margin: 0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+		
+		body {font-family:'Bookman Old Style',sans-serif;color:white;background-color:black;}
+		
+		header {position: fixed;top:0;width:100%;background:#222;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;z-index:1000;}
+		
+		header h1 {font-size:1.5rem;}
+		
+		nav a {color: #fff;text-decoration:none;margin-left:20px;transition:color 0.3s ease;}
+		
+		nav a:hover {color: #00adb5;}
+		
+		section {padding: 100px 20px;max-width: 1100px;margin: auto;}
+		
+		 #home {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 100vh;
+    }
+
+    #Home img {
+      width: 45%;
+      border-radius: 10px;
+    }
+
+    #Home .intro {
+      width: 50%;
+    }
+
+    #Home h2 {
+      font-size: 2.5rem;
+      color: #00adb5;
+    }
+
+    #Home p {
+      margin: 1rem 0;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00adb5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #007f86;
+    }
+	
+		#ICT .ict-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    
+	
+	#AP .ap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+
+
+        </style>
+        </head>
+    <body>
+	<header>
+      <h1>E-Portfolio </h1>
+	  <nav>
+		<a href="#Home"> Personal Space </a>
+		<a href="#ICT"> ICT </a>
+		<a href="#AP"> AP </a>
+		
+	  </nav>
+	</header>
+		<section id="Home">
+			<div class="intro">
+				<h2> Hello, I'm Vince Raphael V. Musngi </h2>
+				<p> Again, I'm Vince Raphael V. Musngi, 13 Years old, Born in November 21, 2011, and I love to play games and eat food </p>
+					<img src="boracay.jpg">
+					<img src="boracay0.jpg">
+				<h2> Friends </h2>
+				<p> Some pictures of me and my friends </p>
+					<img src="bleepbloopbros.jpg">
+					<img src="pic1">
+					<img src="pic2">
+					<img src="pic3">
+					<img src="pic4>
+				<h2> Family </h2>
+				<p> A picture of me and my family </p>
+				<img src="Family.jpg"> 
+				<video width="400" controls>
+					<source src="fambirthday.mp4" type="video/mp4">
+				</video> 
+			</div>
+		</section>
+		
+		<section id="#ICT">
+			<h2> Quarter 2 TLE-ICT </h2>
+			<div class="ict-grid">
+					<h3> Lesson 1 </h3>
+					<p> CSS (Cascading Style Sheets) describes how HTML elements are gonna be displayed on screen, paper or in other media. It can control the layout of multiple web pages all at once. <br>
+					External stylesheets are stored in CSS files. CSS is the language we use to style a Web page. Since CSS separates content from design, it makes websites easier to maintain and more attractive. <br>
+					We use CSS to define styles for your web pages, provides consistency across web pages, saves time, improves accessibility and responsiveness, and enhances design with layout, colors, and animations. 
+					There are also 3 layers of a webpage, the first is the content layer where you define and layout the text, images, animations, sounds, videos, and everything you want to put in a web page with the use of tags. This layer is the underlying HTML code of that page. <br>
+					The content layer needs to have text that is easy to understand, makes sense without a visual representation and is fit for the web, alternative text for every image, sound piece or video that is content, explanations of acronyms and abbreviations, content images need to be unambiguous and text in images needs to have a sufficient size and contrast. <br>
+					Presentation layer is the next layer where you can define how people see your web page in a browser, this layer needs to ensure that text can be zoomed without making the site unusable, ensure that the interactive elements of the site are easy to find, ensure that images and foreground and background have enough contrast and are unambiguous to the colorblind, a consistent navigation, aids the user through business processes, and to separate content into easily understandable units. <br>
+					Last is Behavior layer is where you have a real-time interaction with the web page. The interaction may be simple validation of input or filling out a form even as big as web-based programs. The behavior layer needs to ensure that all the functionality is available to the user regardless of input device, and make the user experience as easy as possible by cutting down on options until they are necessary. <br>
+					Benefits of using CSS include: saving time, easy maintenance, adding style to webpage makes it more pleasing to the eye. <br>
+					Capabilities of CSS are: makes your pages easily updateable, position objects on the page, layer objects on the page, and creates custom tags. <br>
+					Advantages of using CSS are: saves typing and development time, downloads faster, faster page loading, multiple link tags in 1 document, better design flexibility, easier to maintain and update, and separates the structure (HTML) and style (CSS). </p>
+					<h3 class=""> Lesson 2 </h3>
+					<p class=""> CSS is a set of instructions for web browsers to display various elements on a webpage. 
+					It consists of three types: External Style Sheets, Embedded Style Sheets, and Inline Style Sheets. 
+					<ol>
+						<li> External Style Sheets are the most global and allow for consistent styles across pages. </li>
+						<li> Embedded Style Sheets are used for creating document-wide style rules and are placed within an HTML document in the head tag. </li>
+						<li> Inline Style Sheets are used for isolated changes to a headline, paragraph, picture, or other element. </li>
+					</ol>
+					CSS code should always be enclosed in HTML comments to prevent browsers from seeing the CSS code. <br>
+					The style attribute is used to define the style for a single element within an HTML document. <br>
+					<ul>
+						<li> Inline styles are placed within the head part of the HTML file </li>
+						<li> Embedded styles are defined by the container tag style and placed within the HTML file. Embedded styles are document-wide styles, affecting all paragraphs in the web page. 
+					</ul>
+					Linked style sheets, or linked styles, are made outside the HTML file and are linked via the link tag. These styles do not contain any HTML code but only style rules. <br>
+					A CSS file (filename.css) is a style sheet that does not contain anything but the styles and needs to be linked. Creating an external CSS file is simple: open a blank document in Notepad, type the desired style, and click on the 'Add' button. This will create a style sheet that can be modified by changing one CSS file. </p>
+				<h3 class=""> Lesson 3 </h3>
+					<img src="l3(2).jpg">
+					<img src="l3(1).jpg">
+				<br>
+					<img src="l3(11).jpg">
+					<img src="l3(22).jpg">
+				<br>
+					<img src="l(333).jpg">
+					<img src="l(444).jpg">
+				<br>
+					<img src="l3(0).jpg">
+					<img src="l3(01).jpg">
+				<br>
+					<img src="55555.jpg">
+					<img src="543236.jpg">
+				<br>
+					<img src="l3(02).jpg">
+					<img src="l3(03).jpg">
+				<br>
+					<img src="l3(04).jpg:>
+					<img src="l3(05).jpg"> 
+				<br>
+					<img src="l3(06).jpg">
+					<img src="l3(07).jpg">
+					
+				<h3 class="> Lesson 4 </h3>
+					<img src="l4(0).jpg">
+					<img src="l4(1).jpg"> 
+				<br>
+					<img src="l4(2).jpg">
+					<img src="l4(3).jpg">
+				<br>
+					<img src="l4(4).jpg">
+					<img src="l4(5).jpg">
+				<br>
+					<img src="l4(6).jpg">
+					<img src="l4(7).jpg"> 
+				<br>
+					<img src="l4(8).jpg">
+					<img src="l4(9).jpg">
+					
+				<h3 class=""> Lesson 5 </h3>
+					<img src="l5(1).jpg">
+					<img src="l5(2).jpg">
+				<br>
+					<img src="l5(3).jpg">
+					<img src="l5(4).jpg">
+				<br>
+					<img src="l5(5).jpg">
+					<img src="l5(6).jpg">
+				<br>
+					<img src="l5(7).jpg">
+					<img src="l5(8).jpg">
+				<br>
+					<img src="l5(9).jpg">
+					<img src="l5(0).jpg">
+					 
+				<h3 class=""> Lesson 6 </h3>
+					<img src="l6(1).jpg">
+					<img src="l6(2).jpg">
+				<br>
+					<img src="l6(3).jpg">
+					<img src="l6(4).jpg">
+				<br>
+					<img src="l6(5).jpg">
+					<img src="l6(6).jpg">
+				<br>
+					<img src="l6(7).jpg">
+					<img src="l6(8).jpg">
+			</div>
+		</section>
+		
+		<section id="#AP">
+			<div class="ap-grid">
+				<h2> Quarter 2 AP </h2>
+				<h3> Lesson 1:Demand </h3>
+					<ul>  
+						<li> Demand - kakayahan & kagustuhan g tao na makamit at bilhin ang isang produkto o serbisyo ang nagtatakda ng kanyang pangangailangan at kagustuhan </li>
+						<li> Batas ng Demand - pag tataas ang presyo, bababa ang dami ng gusto at kayang bilhin. Pag bababa ang presyo, tataas ang dami ng gusto at kayang bilhin </li>
+						<li> Ceteris Paribus - ang presyo lamang ang salik na nakaaapekto sa pagbabago ng quantity demanded habang ang ibang salik ay hindi naaapekto </li>
+						<li> May inverse na ugnayan sa presyo & quantity demanded dahil may substation effect na kapag tumaas ang presyo, hahanap ng mas mura ang mamimili at ang Incore effect kung saan mas marami ang halaga ng kinikita kapag mas mababa ang presyo </li>
+						<li> Matematikong Pormula: Demand = Kagustuhan + Kakayahan </li>
+						<li> Demandnd Function: Qd = a - bP  </li>
+						<li> Demand Schedule - tsart na nagpapakita ng bilang ng mga kalakal o serbisyo na hinihiling a mga tiyak na presyo, ito rin ay nagpapakita ng mga kalakal at halaga ng mga kalakal na nais bayaran ng mga mamimili sa kanila sa presyo na iyon </li>
+						<li> Demand Curve - nagpapakita ng negatibong produkto relasyon ng presyo ng isang produkto at ang bilang ng produktong handing bilhin ng mamimili </li>
+					</ul>
+					<p> Salik na nakakaapekto sa Demand: </p>
+					<ol>
+						<li> 1. Kita 
+						<li> 2. Populasyon
+						<li> 3. Panlasa
+						<li> 4. Presyo (Complementary - dalawa ang kailangan para maging satisfied, at substitute - pamalit)
+						<li> 5. Inaasahan ng mga mamimili sa presyo sa hinaharap
+						<li> 6. Okasyon
+						<li> 7. Panahon o Klima
+					</ol
+						<img src="appic.jpg">
+						<img src="app2.jpg">
+				<h3> Lesson 2:Supply </h3>
+					<ul>
+						<li> Supply - dami ng produkto o serbisyo na gusting ibenta </li>
+						<li> Batas ng Supply - pag tataas ang presyo, tataas ang dammi ng gusto at kayang ibenta. Pag bababa ang presyo, bababa rin ang dami ng gusto at kayang ibenta </li>
+						<li> Matematikong Pormula: Supply = Pagnanais + Kakayahan </li>
+						<li> Supply Function: Qs = -a + bP </li>
+						<li> Supply Curve - paglipat sa kanan ay pagtaas ng supply, at ang paglipat sa kaliwa ay pagbaba ng supply </li>
+						<li> Supply Schedule - nagpapakita ng dami ng produkto na gusting gawin ng produsyer </li>
+					</ul>
+					<p> Salik na nakakaapekto sa Suply </p>
+					<ol>
+						<li> 1. Pagbabago sa teknolohiya</li>
+						<li> 2. Pagbabago sa halaga ng mga salik ng produksyon</li>
+						<li> 3. Pagbabago sa bilang ng mga nagtitinda</li>
+						<li> 4. Pagbabago sa presyo ng kaugnay na produkto (Complementary at Substitute Products)</li>
+						<li> 5. Ekspektasyon ng presyo</li>
+						<li> 6. Okasyon o Tradisyon</li>
+						<li> 7. Panahon o Klima</li>
+						<li> 8. Kalamidad</li>
+						<li> 9. Dami ng pagkasira o pagbulok ng isang produkto</li>
+						<li> 10. Tulong mula a pamahalaan o subsidiya</li>
+					</ol>
+						<img src="ap3.jpg">
+						<img src="ap4.jpg">
+				<h3> Lesson 3:Price Elasticity </h3>
+					<ul> 
+						<li> Elastisidad ng Demand at Supply
+						<li> Elastisidad - pamamaraan upang masukat ang pagtugon ng mga mamimili at nagtitinda sa pagbabago ng presyo
+						<li> Elastisidad ng Demand (Ed) - pagtugon ng mamimili
+						<li> Elastisidad ng Supply (Es) - pagtugon ng nagtitinda
+					</ul>
+					<p> Mga Uri </p>
+					<ol>
+						<li> Elastic (greater than 1) - mas Malaki ang nagging bahagdan ng pagtugon ng Qd o Qs kaysa sa bahagdan ng pagbabago ng presyo, produktong maraming kapalit o kahalili </li>
+						<li> Di-Elastic (less than 1) - mas maliit ang nagging bahagdan ng pagtugon ng Qd o Qs kaysa sa bahagdan ng pagbabago ng presyo, produktong halos walang kapalit o kahalili </li>
+						<li> Unitary (equal to 1) - pareho ang bahagdan sa presyo sa bahagdan ng pagbabago ng Qd o Qs </li>
+						<li> Ganap na Elastic (∞) - pagbabago sa presyo ay madudulot ng infinite na pagbabago sa Qd o Qs </li>
+						<li> Ganap na Di-Elastic (0) - Qd o Qs ay hindi tumutugon a pagbabago ng presyo </li>
+					</ol>
+						<img src="pa.jpg">
+						<img src="pa1.jpg">
+				<h3> Lesson 4:Market Equilibrium </h3>
+					<ul>
+						<li> Equilibrium - supply at demand ay equal </li>
+						<li> Disequilibrium - supply at demant ay hindi equal </li>
+						<li> Equilibrium Price - pinagkasunduang presyo </li>
+						<li> Equilibrium Quantity - pinagkasunduang dami ng produkto </li>
+						<li> Surplus - mataas ang presyo, mababa ang demand, at mataas ang supply </li>
+						<li> Shortage - mababa ang presyo, mataas ang demand, at mababa ang supply </li>
+					</ul>
+						<img src="equi.jpg">
+						<img src="pit.jpg">
+				<h3> Lesson 5:Estraktura ng Pamilihan </h3>
+					<ul>
+						<li> Pamilihan - lugar kung saan makakamit ang konsyumer ang kanyang pangangailangan at gusto </li>
+						<li> Uri: Lokal, Panrehiyon, Pambansa, Pandaigdigan </li>
+						<li> Estraktura: Ganap na Kompetisyon - Maraming konsyumer at prodyuser, price takers, walang kontrol sa presyo, at Di-Ganap na Kompetisyon - Indibidwal na may kontrol sa presyo </li>
+					</ul>
+					<p> Di-Ganap na Kompetisyon </p>
+					<ul> 
+						<li> Monopolyo - iisang prodyuser, walang kapalit, price maker 
+						<li> Oligopoly – Ilang prodyuser, may kontrol sa presyo, advertising intensive
+						<li> Monopolistic Competition – Katamtamang dami ng prodyuser, may advertising, may kaunting kontrol sa presyo
+						<li> Monopsony – Iisang konsyumer, maraming prodyuser, may impluwensya sa presyo
+					</ul>	
+						<img src="ms.jpg">
+				<h3> Lesson 6:Bahaging Ginagampanan ng Pamahalaan sa Regulasyon ng mga Gawaing Pangkabuhayan</h3>
+					<ul>
+						<li> Price control - paglimit ng produsyer, nakabase sa Republic Act 7581 o Price Control Act kung saan ito ay ang pagkontrol sa presyo ng mga bilihin </li>
+						<li> National Price Coordination Council - mabantayan ang presyo </li>
+						<li> Price Ceiling - Pinakamataas na presyo </li>
+						<li> Price Freeze - ipinagbabawal ang pagtaas ng presyo ng pangunahing bilihin o serbisyo </li> 
+					</ul>
+					<p class=""> Magandang Epekto </p>
+					<ol>
+						<li> Napapapanatili ang abot-kayang presyo </li>
+						<li> Naipagtatanggol ang kapakanan ng mahirap </li>
+						<li> Napapanatali ang katatagan ng presyo </li>
+					</ol>
+					<p> Masamang Epekto </p>
+					<ol> 
+						<li> Maaaring magkulang ang supply </li>
+						<li> Maaaring mawala ng gana ang mga produsyer na nagtitinda </li>
+						<li> Maaaring Magkaroon ng ilegal na bintahan 
+					</ol>
+					<ul>
+						<li> Price Support - upang tulungan ang produsyer </li>
+						<li> Floor Price - pinakamababa na presyo </li>
+					</ul>
+						<img src="er.jpg">
+						<img src="uhm.jpg">
+			</div>
+		</section>
+    </body>
+    </html>
